@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- =========================================
+         01. PAGE METADATA
+         ========================================= -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Printer Help Center</title>
+
+    <link rel="icon" type="image/png" href="assets/icon-mark.png">
+
+    <!-- =========================================
+         02. STYLESHEETS
+         ========================================= -->
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="language.css">
+
+    <!-- =========================================
+         03. JAVASCRIPT
+         ========================================= -->
+
+    <script src="script.js" defer></script>
+    <script src="language.js" defer></script>
+</head>
+
+<body>
+
+    <!-- =========================================
+         04. HEADER & COMPANY LOGO
+         ========================================= -->
+
+    <header class="header">
+
+        <a class="brand" href="#home">
+            <img
+                src="assets/logo.png"
+                alt="Hiwa Rauf Investment & Development"
+                class="company-logo"
+            >
+        </a>
+
+        <a class="home-link" href="#home">Home</a>
+
+    </header>
+
+    <main class="container">
+
+        <!-- =====================================
+             05. PAGE INTRODUCTION
+             ===================================== -->
+
+        <div class="intro">
+            <p class="eyebrow">EMPLOYEE SELF-SERVICE</p>
+            <h1>Printer Help Center</h1>
+            <p>Everything you need to print and scan in the office.</p>
+        </div>
+
+        <!-- =====================================
+             06. PRINTER AUTHENTICATION METHODS
+             ===================================== -->
+
+        <section class="printer-access" id="printer-access">
+
+            <h2>Accessing the Office Printers</h2>
+
+            <div class="access-layout">
+
+                <!-- Primary login method -->
+
+                <div class="access-method">
+
+                    <h3>Primary login method</h3>
+
+                    <img
+                        class="access-image employee-card"
+                        src="assets/id-card-example.png"
+                        alt="Example company-issued ID card"
+                    >
+
+                    <p>
+                        Use your company-issued ID card at the
+                        printer’s card reader to access printing,
+                        scanning and copying services.
+                    </p>
+
+                </div>
+
+                <!-- Secondary login method -->
+
+                <div class="access-method">
+
+                    <h3>Secondary login method</h3>
+
+                    <img
+                        class="access-image papercut-example"
+                        src="assets/secondary-access.png"
+                        alt="Example PaperCut ID and PIN"
+                    >
+
+                    <p>
+                        If you do not have your ID card with you,
+                        use your personal PaperCut ID number and
+                        PIN to log in manually.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =====================================
+             07. NAVIGATION & BREADCRUMBS
+             ===================================== -->
+
+        <nav class="navigation" aria-label="Guide navigation" hidden>
+
+            <a id="back" href="#home">← Back</a>
+
+            <span id="breadcrumb"></span>
+
+        </nav>
+
+        <!-- =====================================
+             08. FIRST-TIME PRINTER SETUP
+             ===================================== -->
+
+        <aside
+            id="first-time-setup"
+            class="first-time-setup"
+            aria-labelledby="setup-heading"
+            hidden
+        >
+
+            <div class="setup-copy">
+
+                <h2 id="setup-heading">
+                    Set up your secondary login method
+                </h2>
+
+                <p>
+                    Generate your personal PaperCut ID and PIN
+                    as an alternative way to access the printers.
+                </p>
+
+            </div>
+
+            <a class="setup-button" href="#setup">
+                First-Time Setup →
+            </a>
+
+        </aside>
+
+        <!-- =====================================
+             09. DYNAMIC MENUS & INSTRUCTIONS
+             ===================================== -->
+
+        <section id="content" aria-labelledby="screen-title"></section>
+
+        <!-- JavaScript fallback -->
+
+        <noscript>
+            Please enable JavaScript to use this guide.
+        </noscript>
+
+    </main>
+
+    <!-- =========================================
+         10. FOOTER
+         ========================================= -->
+
+    <footer>
+
+        <img
+            src="assets/Icon Mark.png"
+            alt="Hiwa Rauf"
+            class="footer-logo"
+        >
+
+        <strong>Need help?</strong>
+
+        <p>Contact the IT Department for further assistance.</p>
+
+        <p class="copyright">
+            Hiwa Rauf for Investment & Development
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

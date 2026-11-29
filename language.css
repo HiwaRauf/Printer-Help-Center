@@ -1,0 +1,111 @@
+
+/* =========================================
+   LANGUAGE STYLESHEET
+   Load after style.css
+   ========================================= */
+
+
+/* =========================================
+   01. LANGUAGE HEADER ACTIONS
+   ========================================= */
+
+.language-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+
+/* =========================================
+   02. LANGUAGE TOGGLE BUTTON
+   ========================================= */
+
+.language-toggle {
+    font: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--white);
+    background: var(--primary);
+    border: 1px solid var(--primary);
+    border-radius: 8px;
+    padding: 8px 14px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.language-toggle:hover {
+    background: #304850;
+}
+
+
+/* =========================================
+   03. ACCESSIBILITY
+   ========================================= */
+
+.language-toggle:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 3px;
+}
+
+
+/* =========================================
+   04. RIGHT-TO-LEFT (RTL) — KURDISH
+   ========================================= */
+
+/* Preserve the header layout */
+
+html[dir="rtl"] .header {
+    direction: ltr;
+}
+
+html[dir="rtl"] .home-link {
+    direction: rtl;
+}
+
+/* Kurdish typography */
+
+html[dir="rtl"] h1,
+html[dir="rtl"] .eyebrow {
+    letter-spacing: normal;
+}
+
+/* Instruction text alignment */
+
+html[dir="rtl"] .step-row {
+    text-align: start;
+}
+
+/* Preserve instructional image order */
+
+html[dir="rtl"] .step-images {
+    direction: ltr;
+}
+
+/* Allow translated button text to wrap */
+
+html[dir="rtl"] .step-action-button {
+    white-space: normal;
+}
+
+
+/* =========================================
+   05. RESPONSIVE DESIGN — SMALL PHONES
+   ========================================= */
+
+@media (max-width: 480px) {
+
+    .header {
+        gap: 10px;
+    }
+
+    .language-header-actions {
+        gap: 5px;
+    }
+
+    .language-toggle {
+        font-size: 12px;
+        padding: 8px 10px;
+    }
+
+}
